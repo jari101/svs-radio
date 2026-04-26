@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-black: #0A0A0A;
+  --color-white: #F5F5F0;
+}
+
+html, body {
+  background-color: #0A0A0A;
+  color: #F5F5F0;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-display); }
+  .font-body    { font-family: var(--font-body); }
+  .font-accent  { font-family: var(--font-accent); }
+  .text-svs-black { color: var(--color-black); }
+  .text-svs-white { color: var(--color-white); }
+  .bg-svs-black   { background-color: var(--color-black); }
+  .bg-svs-white   { background-color: var(--color-white); }
+}
